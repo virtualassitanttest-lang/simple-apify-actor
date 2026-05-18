@@ -6,15 +6,23 @@
         "overview": {
             "title": "Overview",
             "description": "A simple overview of scraped pages.",
-            "displayType": "table",
-            "properties": {
-                "url": {
-                    "title": "Target URL",
-                    "format": "link"
-                },
-                "title": {
-                    "title": "Page Title",
-                    "format": "text"
+            "transformation": {
+                "fields": [
+                    "url",
+                    "title"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "url": {
+                        "label": "Target URL",
+                        "format": "link"
+                    },
+                    "title": {
+                        "label": "Page Title",
+                        "format": "text"
+                    }
                 }
             }
         }
