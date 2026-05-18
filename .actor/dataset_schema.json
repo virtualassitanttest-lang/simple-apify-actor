@@ -1,0 +1,22 @@
+{
+    "actorSpecification": 1,
+    "title": "Dataset schema for Simple Page Scraper",
+    "description": "This schema defines the output of the scraper for the Apify UI.",
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "description": "A simple overview of scraped pages.",
+            "displayType": "table",
+            "properties": {
+                "url": {
+                    "title": "Target URL",
+                    "format": "link"
+                },
+                "title": {
+                    "title": "Page Title",
+                    "format": "text"
+                }
+            }
+        }
+    }
+}

@@ -8,5 +8,8 @@
     "templateId": "node-puppeteer"
   },
   "input": "./INPUT_SCHEMA.json",
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
 }
