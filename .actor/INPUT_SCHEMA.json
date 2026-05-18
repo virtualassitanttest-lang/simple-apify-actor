@@ -1,0 +1,15 @@
+{
+    "title": "Input schema for the Simple Page Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "Target URL",
+            "type": "string",
+            "description": "The URL of the webpage you want to scrape",
+            "editor": "textfield",
+            "prefill": "https://example.com"
+        }
+    },
+    "required": ["url"]
+}
